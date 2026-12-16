@@ -12,6 +12,7 @@
 | [0001-two-sum](https://github.com/sharaprahersini/leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/sharaprahersini/leetcode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/sharaprahersini/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/sharaprahersini/leetcode/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -21,8 +22,10 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/sharaprahersini/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/sharaprahersini/leetcode/tree/master/0242-valid-anagram) |
 ## String
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/sharaprahersini/leetcode/tree/master/0013-roman-to-integer) |
+| [0242-valid-anagram](https://github.com/sharaprahersini/leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
