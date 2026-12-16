@@ -6,7 +6,7 @@ public:
         {
             if(s[i] >= 'A' && s[i] <= 'Z')
             {
-                s[i] = s[i] + 32;
+                s[i] = tolower(s[i]);
             }
         }
 
