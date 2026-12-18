@@ -27,6 +27,15 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/sharaprahersini/leetcode/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/sharaprahersini/leetcode/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/sharaprahersini/leetcode/tree/master/0242-valid-anagram) |
 | [0709-to-lower-case](https://github.com/sharaprahersini/leetcode/tree/master/0709-to-lower-case) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sharaprahersini/leetcode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sharaprahersini/leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
